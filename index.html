@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
     
     <!-- SEO META TAGS -->
     <title>CARGO SERVICE LLC | Air Freight to Russia - Ural Airlines Representative</title>
@@ -43,6 +43,7 @@
             color: #172D50;
             font-size: 16px;
             line-height: 1.6;
+            overflow-x: hidden; /* Prevents horizontal scroll */
         }
         h1, h2, h3, h4, h5, h6 {
             font-family: 'Montserrat', sans-serif;
@@ -56,10 +57,10 @@
             position: relative;
         }
         .marquee-content {
-            display: block; /* Changed from inline-block to block */
-            text-align: center; /* Centered text */
+            display: block;
+            text-align: center;
             padding: 0;
-            animation: none; /* Animation disabled */
+            animation: none;
             transform: none;
         }
 
@@ -70,7 +71,7 @@
             height: auto;
         }
         header img.logo-img {
-            max-height: 48px; 
+            max-height: 40px; /* Smaller for mobile */
             width: auto;
             object-fit: contain;
         }
@@ -141,14 +142,28 @@
             margin-left: auto;
         }
 
+        /* MOBILE MENU OVERLAY FIX */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(100%); /* Hidden by default */
+        }
+        #mobile-menu.open {
+            transform: translateX(0); /* Visible */
+        }
+
         /* Mobile Optimizations */
         @media (max-width: 768px) {
-            h1 { font-size: 2rem !important; }
-            h2 { font-size: 1.75rem !important; }
+            h1 { font-size: 1.8rem !important; }
+            h2 { font-size: 1.5rem !important; }
             .container { padding-left: 1rem; padding-right: 1rem; }
-            section { padding-top: 3rem !important; padding-bottom: 3rem !important; }
-            #home { min-height: auto; padding: 4rem 0; }
-            .project-photo { height: 200px; }
+            section { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+            #home { min-height: auto; padding: 3rem 0; }
+            .project-photo { height: 180px; }
+            
+            /* Make tables scrollable on mobile */
+            .overflow-x-auto {
+                -webkit-overflow-scrolling: touch;
+            }
         }
     </style>
     
@@ -163,16 +178,17 @@
     </div>
 
     <!-- HEADER -->
-    <header class="sticky top-0 z-50 bg-white border-b border-border-grey shadow-sm">
+    <header class="sticky top-0 z-40 bg-white border-b border-border-grey shadow-sm">
         <div class="container mx-auto px-4 py-3 flex justify-between items-center">
             <a class="flex items-center gap-3 hover:opacity-80 transition" href="#home">
                 <!-- Logo with error handling -->
                 <img alt="Cargo Service Logo" class="logo-img" 
                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" 
                      src="images/logo.png"/>
-                <div class="h-12 w-32 img-placeholder rounded text-[10px] border-none bg-transparent hidden" style="min-height: 48px;">CARGO SERVICE</div>
+                <div class="h-10 w-24 img-placeholder rounded text-[8px] border-none bg-transparent hidden" style="min-height: 40px;">CARGO SERVICE</div>
             </a>
 
+            <!-- Desktop Nav -->
             <nav class="hidden lg:flex items-center gap-8 font-medium text-xs uppercase tracking-wide">
                 <a class="hover:text-ruby transition-colors py-2" data-i18n="nav_home" href="#home">HOME</a>
                 <a class="hover:text-ruby transition-colors py-2" data-i18n="nav_about" href="#about">ABOUT US</a>
@@ -192,31 +208,41 @@
                 <a class="bg-ruby hover:bg-ruby-dark text-white px-6 py-2.5 rounded text-xs font-semibold uppercase transition-all-300" data-i18n="btn_quote" href="#contact">Request a Quote</a>
             </div>
 
-            <button class="lg:hidden text-xl text-navy" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <!-- Mobile Menu Button -->
+            <button class="lg:hidden text-2xl text-navy p-2" onclick="toggleMobileMenu()">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
-
-        <!-- Mobile Menu -->
-        <div class="hidden lg:hidden bg-white border-t p-4 absolute w-full shadow-lg" id="mobile-menu">
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_home" href="#home">HOME</a>
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_about" href="#about">ABOUT US</a>
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_schedule" href="#schedule">SCHEDULE</a>
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_services" href="#services">SERVICES</a>
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="projects" href="#projects">PROJECTS</a>
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_dg" href="#dangerous-goods">DANGEROUS GOODS</a>
-            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_contact" href="#contact">CONTACT</a>
-            
-            <div class="mt-4 pt-2">
-                <label class="block text-xs font-bold mb-2 text-navy" data-i18n="language">Language</label>
-                <select class="w-full p-2 border rounded bg-cool-grey text-sm" id="mobile-lang">
-                    <option value="en">EN</option>
-                    <option value="ru">RU</option>
-                    <option value="hy">HY</option>
-                </select>
-            </div>
-        </div>
     </header>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-50 flex flex-col p-6 lg:hidden">
+        <div class="flex justify-between items-center mb-8">
+            <span class="font-bold text-xl text-navy">MENU</span>
+            <button class="text-2xl text-navy" onclick="toggleMobileMenu()">
+                <i class="fa-solid fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="flex flex-col gap-4 text-lg font-medium text-navy">
+            <a class="py-2 border-b border-gray-100" data-i18n="nav_home" href="#home" onclick="toggleMobileMenu()">HOME</a>
+            <a class="py-2 border-b border-gray-100" data-i18n="nav_about" href="#about" onclick="toggleMobileMenu()">ABOUT US</a>
+            <a class="py-2 border-b border-gray-100" data-i18n="nav_schedule" href="#schedule" onclick="toggleMobileMenu()">SCHEDULE</a>
+            <a class="py-2 border-b border-gray-100" data-i18n="nav_services" href="#services" onclick="toggleMobileMenu()">SERVICES</a>
+            <a class="py-2 border-b border-gray-100" data-i18n="projects" href="#projects" onclick="toggleMobileMenu()">PROJECTS</a>
+            <a class="py-2 border-b border-gray-100" data-i18n="nav_dg" href="#dangerous-goods" onclick="toggleMobileMenu()">DANGEROUS GOODS</a>
+            <a class="py-2 border-b border-gray-100" data-i18n="nav_contact" href="#contact" onclick="toggleMobileMenu()">CONTACT</a>
+        </div>
+
+        <div class="mt-auto pt-8 border-t border-gray-200">
+            <label class="block text-xs font-bold mb-2 text-navy" data-i18n="language">Language</label>
+            <select class="w-full p-3 border rounded bg-cool-grey text-sm font-bold" id="mobile-lang">
+                <option value="en">ENGLISH</option>
+                <option value="ru">РУССКИЙ</option>
+                <option value="hy">ՀԱՅԵՐԵՆ</option>
+            </select>
+        </div>
+    </div>
 
     <!-- HERO SECTION -->
     <section class="relative flex items-center bg-navy overflow-hidden scroll-mt-[70px] min-h-[520px] py-20" id="home">
@@ -844,6 +870,11 @@
 
         // --- FUNCTIONS ---
         let currentLang = 'en';
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('open');
+        }
 
         function setLang(lang) {
             currentLang = lang;
