@@ -6,15 +6,8 @@
     
     <!-- SEO META TAGS -->
     <title>CARGO SERVICE LLC | Air Freight to Russia - Ural Airlines Representative</title>
-    <meta content="CARGO SERVICE LLC provides reliable air freight from Armenia to Russia. Official representative of Ural Airlines. Dangerous goods transportation, shipments to Moscow, Yekaterinburg and Urals regions." name="description"/>
-    <meta content="Air Freight Armenia to Russia, Cargo Service LLC, Ural Airlines Armenia, Dangerous Goods Transport, Air Cargo Yerevan to Moscow, Logistics Armenia, Shipments to Urals" name="keywords"/>
-    <meta content="CARGO SERVICE LLC" name="author"/>
+    <meta content="CARGO SERVICE LLC provides reliable air freight from Armenia to Russia. Official representative of Ural Airlines." name="description"/>
     
-    <!-- Open Graph -->
-    <meta content="CARGO SERVICE LLC | Air Freight to Russia" property="og:title"/>
-    <meta content="Reliable air freight solutions from Armenia to Russia since 2004. Official Ural Airlines representative." property="og:description"/>
-    <meta content="images/hero.jpg" property="og:image"/>
-
     <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet"/>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
@@ -78,7 +71,6 @@
             max-width: 100%;
             height: auto;
         }
-        /* Ensure logo fits perfectly in header without stretching */
         header img.logo-img {
             max-height: 48px; 
             width: auto;
@@ -151,11 +143,6 @@
             margin-left: auto;
         }
 
-        /* Table Hover */
-        tbody tr:hover {
-            background-color: #f9fafb;
-        }
-
         /* Mobile Optimizations */
         @media (max-width: 768px) {
             h1 { font-size: 2rem !important; }
@@ -214,16 +201,17 @@
 
         <!-- Mobile Menu -->
         <div class="hidden lg:hidden bg-white border-t p-4 absolute w-full shadow-lg" id="mobile-menu">
-            <a class="block py-2 text-sm" data-i18n="nav_home" href="#home">HOME</a>
-            <a class="block py-2 text-sm" data-i18n="nav_about" href="#about">ABOUT US</a>
-            <a class="block py-2 text-sm" data-i18n="nav_schedule" href="#schedule">SCHEDULE</a>
-            <a class="block py-2 text-sm" data-i18n="nav_services" href="#services">SERVICES</a>
-            <a class="block py-2 text-sm" data-i18n="projects" href="#projects">PROJECTS</a>
-            <a class="block py-2 text-sm" data-i18n="nav_dg" href="#dangerous-goods">DANGEROUS GOODS</a>
-            <a class="block py-2 text-sm" data-i18n="nav_contact" href="#contact">CONTACT</a>
-            <div class="mt-4 border-t pt-4">
-                <label class="block text-xs font-bold mb-2" data-i18n="language">Language</label>
-                <select class="w-full p-2 border rounded bg-cool-grey" id="mobile-lang">
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_home" href="#home">HOME</a>
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_about" href="#about">ABOUT US</a>
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_schedule" href="#schedule">SCHEDULE</a>
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_services" href="#services">SERVICES</a>
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="projects" href="#projects">PROJECTS</a>
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_dg" href="#dangerous-goods">DANGEROUS GOODS</a>
+            <a class="block py-2 text-sm border-b border-gray-100" data-i18n="nav_contact" href="#contact">CONTACT</a>
+            
+            <div class="mt-4 pt-2">
+                <label class="block text-xs font-bold mb-2 text-navy" data-i18n="language">Language</label>
+                <select class="w-full p-2 border rounded bg-cool-grey text-sm" id="mobile-lang">
                     <option value="en">EN</option>
                     <option value="ru">RU</option>
                     <option value="hy">HY</option>
@@ -473,19 +461,29 @@
         </div>
     </section>
 
+    <!-- DOCUMENTS SECTION -->
+    <section class="py-24 bg-cool-grey scroll-mt-[70px]" id="documents">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-navy mb-16 text-center" data-i18n="docs_title">Documents & Certificates</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="documents-grid">
+                <!-- Documents will be injected here by JS -->
+            </div>
+        </div>
+    </section>
+
     <!-- PARTNERS -->
-    <section class="py-24 bg-cool-grey scroll-mt-[70px]" id="partners">
+    <section class="py-24 bg-white scroll-mt-[70px]" id="partners">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl font-bold text-navy mb-16 text-center" data-i18n="partners_title">AIRLINE PARTNERS</h2>
             <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
-                <div class="bg-white p-8 rounded-xl shadow-sm text-center flex flex-col items-center h-full border border-border-grey">
+                <div class="bg-cool-grey p-8 rounded-xl shadow-sm text-center flex flex-col items-center h-full border border-border-grey">
                     <div class="h-24 w-full mb-6 flex items-center justify-center">
                         <img alt="Ural Airlines" class="h-full object-contain" loading="lazy" onerror="this.src='https://placehold.co/200x100?text=URAL+AIRLINES'" src="images/ural-airlines.png">
                     </div>
                     <h3 class="font-bold text-xl text-navy mb-2">URAL AIRLINES</h3>
                     <p class="text-sm text-text-secondary" data-i18n="partner_ural_desc">Official Representative in Armenia</p>
                 </div>
-                <div class="bg-white p-8 rounded-xl shadow-sm text-center flex flex-col items-center h-full border border-border-grey">
+                <div class="bg-cool-grey p-8 rounded-xl shadow-sm text-center flex flex-col items-center h-full border border-border-grey">
                     <div class="h-24 w-full mb-6 flex items-center justify-center">
                         <img alt="Hayways" class="h-full object-contain" loading="lazy" onerror="this.src='https://placehold.co/200x100?text=HAYWAYS'" src="images/hayways.png">
                     </div>
@@ -497,22 +495,22 @@
     </section>
 
     <!-- FAQ SECTION -->
-    <section class="py-24 bg-white scroll-mt-[70px]" id="faq">
+    <section class="py-24 bg-cool-grey scroll-mt-[70px]" id="faq">
         <div class="container mx-auto px-4 max-w-3xl">
             <h2 class="text-3xl font-bold text-navy mb-16 text-center" data-i18n="faq_title">FREQUENTLY ASKED QUESTIONS</h2>
             <div class="space-y-6">
                 <!-- Q1 -->
-                <div class="border border-border-grey rounded-xl p-6 hover:shadow-md transition bg-cool-grey/30">
+                <div class="border border-border-grey rounded-xl p-6 hover:shadow-md transition bg-white">
                     <h3 class="font-bold text-navy mb-3 text-lg" data-i18n="faq_q1">Do you transport Dangerous Goods?</h3>
                     <p class="text-sm text-text-secondary leading-relaxed" data-i18n="faq_a1">Yes, we hold the necessary certifications and have professional specialists to handle Dangerous Goods transportation safely and legally.</p>
                 </div>
                 <!-- Q2 -->
-                <div class="border border-border-grey rounded-xl p-6 hover:shadow-md transition bg-cool-grey/30">
+                <div class="border border-border-grey rounded-xl p-6 hover:shadow-md transition bg-white">
                     <h3 class="font-bold text-navy mb-3 text-lg" data-i18n="faq_q2">Can you ship cargo from Russia to Armenia now?</h3>
                     <p class="text-sm text-text-secondary leading-relaxed" data-i18n="faq_a2">Absolutely. As the official representative of Ural Airlines, we ensure uninterrupted cargo flights between Moscow/Yekaterinburg and Yerevan despite restrictions.</p>
                 </div>
                 <!-- Q3 -->
-                <div class="border border-border-grey rounded-xl p-6 hover:shadow-md transition bg-cool-grey/30">
+                <div class="border border-border-grey rounded-xl p-6 hover:shadow-md transition bg-white">
                     <h3 class="font-bold text-navy mb-3 text-lg" data-i18n="faq_q3">How is the shipping cost calculated?</h3>
                     <p class="text-sm text-text-secondary leading-relaxed" data-i18n="faq_a3">Cost depends on weight and volume. The volumetric weight is calculated as (Length x Width x Height) / 6000. You pay for the higher of the two weights.</p>
                 </div>
@@ -627,6 +625,7 @@
             <div class="flex justify-center gap-6 mb-4">
                 <a class="hover:text-ruby transition uppercase tracking-wide" data-i18n="nav_faq" href="#faq">FAQ</a>
                 <a class="hover:text-ruby transition uppercase tracking-wide" data-i18n="nav_partners" href="#partners">Partners</a>
+                <a class="hover:text-ruby transition uppercase tracking-wide" data-i18n="nav_docs" href="#documents">Documents</a>
             </div>
         </div>
     </footer>
@@ -639,7 +638,7 @@
                 <button class="text-white hover:text-gray-200" onclick="toggleChat()"><i class="fa-solid fa-times"></i></button>
             </div>
             <div class="chat-body" id="chat-body">
-                <div class="msg msg-bot" data-i18n="chat_welcome">Hello! How can I help you with your position today?</div>
+                <div class="msg msg-bot" data-i18n="chat_welcome">Hello! How can I help you with your cargo today?</div>
             </div>
             <div class="chat-input">
                 <input class="flex-1 border p-2 text-sm rounded-l outline-none" id="chat-input-field" placeholder="Type here..." type="text"/>
@@ -654,6 +653,12 @@
     <!-- JAVASCRIPT LOGIC -->
     <script>
         // --- DATA & CONFIG ---
+        const documentsList = [
+            { file: 'docs/ural-airlines-authorization.pdf', title: { en: 'Ural Airlines Authorization', ru:'Авторизация Ural Airlines', hy: 'Ural Airlines-ի լիազորություն' } },
+            { file: 'docs/dgr-training-certificate.pdf', title: { en: 'DGR Training Certificate', ru: 'Сертификат DGR', hy: 'DGR վկայական' } },
+            { file: 'docs/company-registration.pdf', title: { en: 'Company Registration', ru: 'Регистрация компании', hy: 'Ընկերության գրանցում' } }
+        ];
+
         const flightSchedule = [
             { airline: "URAL AIRLINES", route: "Yerevan (EVN) – Moscow (VKO)", days: "Daily", dep: "14:00", cutoff: "12:00", transit: "~3h 30m", status: "Active" },
             { airline: "URAL AIRLINES", route: "Yerevan (EVN) – Yekaterinburg (SVX)", days: "3x Weekly", dep: "10:00", cutoff: "08:00", transit: "~3h 15m", status: "Active" }
@@ -661,7 +666,7 @@
 
         const translations = {
             en: {
-                nav_home: "HOME", nav_about: "ABOUT US", nav_schedule: "SCHEDULE", nav_services: "SERVICES", nav_dg: "DANGEROUS GOODS", nav_contact: "CONTACT",
+                nav_home: "HOME", nav_about: "ABOUT US", nav_schedule: "SCHEDULE", nav_services: "SERVICES", nav_dg: "DANGEROUS GOODS", nav_docs: "DOCUMENTS", nav_partners: "PARTNERS", nav_faq: "FAQ", nav_contact: "CONTACT",
                 btn_quote: "Request a Quote", badge_ural: "Official Ural Airlines Representative",
                 hero_title: "Air freight between Armenia and Russia",
                 hero_desc: "Reliable international air freight solutions backed by over 20 years of logistics experience.",
@@ -690,6 +695,7 @@
                 dg_docs: "Required Documents:", dg_doc0: "Shipper's Declaration", dg_doc1: "Safety Data Sheet (SDS)", dg_doc2: "Air Waybill",
                 dg_packaging: "Packaging & Labelling", dg_packaging_desc: "All packages must be properly labeled and packed according to UN specifications.",
                 dg_contact_note: "Contact us before shipping any dangerous goods.", btn_dg_quote: "Request a DG Quote",
+                docs_title: "Documents & Certificates",
                 partners_title: "AIRLINE PARTNERS", partner_ural_desc: "Official Representative in Armenia", partner_hayways_desc: "Strategic Cooperation Partner",
                 faq_title: "FREQUENTLY ASKED QUESTIONS",
                 faq_q1: "Do you transport Dangerous Goods?", faq_a1: "Yes, we hold the necessary certifications and have professional specialists.",
@@ -700,10 +706,10 @@
                 weight: "Weight (kg)", cargo_type: "Cargo Type", select_type: "Select Type", general: "General Cargo", dangerous: "Dangerous Goods", valuable: "Valuable Cargo",
                 lbl_vol: "Vol. Weight:", charge: "Chargeable weight", ph_msg: "Message details...", email_send: "Send inquiry",
                 chat_title: "CARGO ASSISTANT", chat_welcome: "Hello! How can I help you with your cargo today?",
-                official: "Check official airport schedule", language: "Language"
+                official: "Check official airport schedule", language: "Language", footer0: "© 2026 CARGO SERVICE LLC.", footer1: "Legal Name: CARGO SERVICE LLC"
             },
             ru: {
-                nav_home: "ГЛАВНАЯ", nav_about: "О НАС", nav_schedule: "РАСПИСАНИЕ", nav_services: "УСЛУГИ", nav_dg: "ОПАСНЫЕ ГРУЗЫ", nav_contact: "КОНТАКТЫ",
+                nav_home: "ГЛАВНАЯ", nav_about: "О НАС", nav_schedule: "РАСПИСАНИЕ", nav_services: "УСЛУГИ", nav_dg: "ОПАСНЫЕ ГРУЗЫ", nav_docs: "ДОКУМЕНТЫ", nav_partners: "ПАРТНЕРЫ", nav_faq: "FAQ", nav_contact: "КОНТАКТЫ",
                 btn_quote: "Запросить цену", badge_ural: "Официальный представитель Ural Airlines",
                 hero_title: "Авиаперевозки между Арменией и Россией",
                 hero_desc: "Надежные международные авиагрузовые решения с более чем 20-летним опытом.",
@@ -732,6 +738,7 @@
                 dg_docs: "Необходимые документы:", dg_doc0: "Декларация отправителя", dg_doc1: "Паспорт безопасности (SDS)", dg_doc2: "Авианакладная",
                 dg_packaging: "Упаковка и маркировка", dg_packaging_desc: "Все упаковки должны быть правильно маркированы по стандартам ООН.",
                 dg_contact_note: "Свяжитесь с нами перед отправкой опасных грузов.", btn_dg_quote: "Запросить расчет DG",
+                docs_title: "Документы и сертификаты",
                 partners_title: "ПАРТНЕРЫ", partner_ural_desc: "Официальный представитель в Армении", partner_hayways_desc: "Стратегический партнер",
                 faq_title: "ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ",
                 faq_q1: "Перевозите ли вы опасные грузы?", faq_a1: "Да, у нас есть необходимые сертификаты и специалисты.",
@@ -742,10 +749,10 @@
                 weight: "Вес (кг)", cargo_type: "Тип груза", select_type: "Выберите тип", general: "Общий груз", dangerous: "Опасный груз", valuable: "Ценный груз",
                 lbl_vol: "Объемный вес:", charge: "Оплачиваемый вес", ph_msg: "Детали сообщения...", email_send: "Отправить заявку",
                 chat_title: "ПОМОЩНИК", chat_welcome: "Здравствуйте! Чем я могу помочь вам с грузом?",
-                official: "Официальное расписание аэропорта", language: "Язык"
+                official: "Официальное расписание аэропорта", language: "Язык", footer0: "© 2026 CARGO SERVICE LLC.", footer1: "Юридическое название: CARGO SERVICE LLC"
             },
             hy: {
-                nav_home: "ԳԼԽԱՎՈՐ", nav_about: "ՄԵՐ ՄԱՍԻՆ", nav_schedule: "ԺԱՄԱՆԱՑՈՒՅՑ", nav_services: "ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐ", nav_dg: "ՎՏԱՆԳԱՎՈՐ ԲԵՌՆԵՐ", nav_contact: "ԿԱՊ",
+                nav_home: "ԳԼԽԱՎՈՐ", nav_about: "ՄԵՐ ՄԱՍԻՆ", nav_schedule: "ԺԱՄԱՆԱՑՈՒՅՑ", nav_services: "ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐ", nav_dg: "ՎՏԱՆԳԱՎՈՐ ԲԵՌՆԵՐ", nav_docs: "ՓԱՍՏԱԹՂԹԵՐ", nav_partners: "ԳՈՐԾԸՆԿԵՐՆԵՐ", nav_faq: "ՀՏՀ", nav_contact: "ԿԱՊ",
                 btn_quote: "Պատվիրել գինը", badge_ural: "Ural Airlines-ի պաշտոնական ներկայացուցիչ",
                 hero_title: "Ավիաբեռնափոխադրումներ Հայաստանի և Ռուսաստանի միջև",
                 hero_desc: "Վստահելի միջազգային ավիաբեռնափոխադրումներ՝ 20 տարվա փորձով։",
@@ -774,6 +781,7 @@
                 dg_docs: "Անհրաժեշտ փաստաթղթեր:", dg_doc0: "Առաքողի հայտարարագիր", dg_doc1: "Անվտանգության տվյալների թերթիկ (SDS)", dg_doc2: "Ավիաբեռնագիր",
                 dg_packaging: "Փաթեթավորում և պիտակավորում", dg_packaging_desc: "Բոլոր փաթեթները պետք է պիտակավորված լինեն ըստ ՄԱԿ-ի ստանդարտների։",
                 dg_contact_note: "Ուղարկելուց առաջ կապվեք մեզ հետ։", btn_dg_quote: "Պատվիրել DG գինը",
+                docs_title: "Փաստաթղթեր և վկայականներ",
                 partners_title: "ԳՈՐԾԸՆԿԵՐՆԵՐ", partner_ural_desc: "Պաշտոնական ներկայացուցիչ Հայաստանում", partner_hayways_desc: "Ռազմավարական գործընկեր",
                 faq_title: "ՀԱՃԱԽԱԿԻ ՏՐՎՈՂ ՀԱՐՑԵՐ",
                 faq_q1: "Արդյոք դուք փոխադրու՞մ եք վտանգավոր բեռներ։", faq_a1: "Այո, մենք ունենք համապատասխան սերտիֆիկատներ և մասնագետներ։",
@@ -784,7 +792,7 @@
                 weight: "Քաշ (կգ)", cargo_type: "Բեռի տեսակ", select_type: "Ընտրեք տեսակը", general: "Ընդհանուր բեռ", dangerous: "Վտանգավոր բեռ", valuable: "Արժեքավոր բեռ",
                 lbl_vol: "Ծավալային քաշ:", charge: "Վճարովի քաշ", ph_msg: "Հաղորդագրության մանրամասներ...", email_send: "Ուղարկել հայտը",
                 chat_title: "ՕԳՆԱԿԱՆ", chat_welcome: "Ողջույն: Ինչպե՞ս կարող եմ օգնել ձեզ բեռնափոխադրման հարցում։",
-                official: "Օդանավակայանի պաշտոնական ժամանակացույց", language: "Լեզու"
+                official: "Օդանավակայանի պաշտոնական ժամանակացույց", language: "Լեզու", footer0: "© 2026 CARGO SERVICE LLC.", footer1: "Իրավաբանական անուն՝ CARGO SERVICE LLC"
             }
         };
 
@@ -809,6 +817,7 @@
             
             // Re-render dynamic content
             renderSchedule();
+            renderDocuments();
         }
 
         function renderSchedule() {
@@ -828,14 +837,26 @@
             });
         }
 
+        function renderDocuments() {
+            const grid = document.getElementById('documents-grid');
+            grid.innerHTML = '';
+            documentsList.forEach(doc => {
+                const div = document.createElement('div');
+                div.className = 'bg-white p-6 rounded-xl border border-border-grey text-center hover:shadow-md transition';
+                div.innerHTML = `
+                    <i class="fa-solid fa-file-pdf text-4xl text-ruby mb-4"></i>
+                    <h4 class="font-bold text-navy mb-2">${doc.title[currentLang]}</h4>
+                    <a href="${doc.file}" target="_blank" class="text-xs text-ruby font-bold uppercase hover:underline">Download PDF</a>
+                `;
+                grid.appendChild(div);
+            });
+        }
+
         // Volume Calculator Logic
         function calcVolume() {
             const w = parseFloat(document.getElementById('calc-weight').value) || 0;
-            // Simplified for demo, usually needs L/W/H inputs
-            // Assuming standard pallet for demo if not provided, or just showing logic
-            // For this demo, let's assume user enters weight and we show a dummy vol weight or add inputs later
-            // Let's just update the display for now based on weight input to show interactivity
-            const volWeight = 0; // Placeholder
+            // Simplified for demo
+            const volWeight = 0; 
             document.getElementById('vol-result').textContent = volWeight.toFixed(2);
             document.getElementById('charge-result').textContent = Math.max(w, volWeight).toFixed(2);
         }
@@ -865,7 +886,8 @@
             setTimeout(() => {
                 const botDiv = document.createElement('div');
                 botDiv.className = 'msg msg-bot';
-                botDiv.textContent = translations[currentLang].faq_a9 || "Thank you. Our specialist will contact you shortly.";
+                // Fixed typo: "cargo" instead of "charge"
+                botDiv.textContent = translations[currentLang].chat_welcome.replace("Hello! ", "") + " Please fill out the quote form for detailed pricing.";
                 body.appendChild(botDiv);
                 body.scrollTop = body.scrollHeight;
             }, 1000);
@@ -877,6 +899,7 @@
         // Initialize
         document.addEventListener('DOMContentLoaded', () => {
             renderSchedule();
+            renderDocuments();
             setLang('en'); // Default
             
             // Language Listeners
